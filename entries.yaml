@@ -1086,25 +1086,6 @@
   b2_integration: https://www.backblaze.com/docs/cloud-storage-s3-compatible-api
   last_verified: 2026-03-01
 
-- name: imgproxy
-  url: https://github.com/imgproxy/imgproxy
-  docs_url: https://docs.imgproxy.net
-  description: Self-hosted server that resizes, converts, and optimizes images on the fly via signed URLs, with S3-compatible storage as a source. Open-source edition; imgproxy Pro is a separate commercial edition.
-  category: image-storage-and-delivery
-  github: imgproxy/imgproxy
-  license: Apache-2.0
-  b2_integration: ""
-  last_verified: 2026-11-30
-
-- name: imagor
-  url: https://github.com/cshum/imagor
-  description: libvips-based image processing server and Go library with Thumbor-compatible URLs and S3-compatible loaders.
-  category: image-storage-and-delivery
-  github: cshum/imagor
-  license: Apache-2.0
-  b2_integration: ""
-  last_verified: 2026-11-30
-
 # ---------------- Evaluation and Observability ----------------
 
 - name: pytorch-fid
