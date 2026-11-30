@@ -1089,7 +1089,7 @@
 - name: imgproxy
   url: https://github.com/imgproxy/imgproxy
   docs_url: https://docs.imgproxy.net
-  description: Self-hosted server that resizes, converts, and optimizes images on the fly via signed URLs, with S3-compatible storage as a source. Open-source edition; a separate paid Pro edition adds features.
+  description: Self-hosted server that resizes, converts, and optimizes images on the fly via signed URLs, with S3-compatible storage as a source. Open-source edition; imgproxy Pro is a separate commercial edition.
   category: image-storage-and-delivery
   github: imgproxy/imgproxy
   license: Apache-2.0
