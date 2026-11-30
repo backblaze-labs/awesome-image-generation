@@ -520,6 +520,16 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: Krea 2
+  url: https://github.com/krea-ai/krea-2
+  docs_url: https://www.krea.ai/docs/api-reference/introduction
+  description: "Open-weight image model from Krea with inference code: a RAW base checkpoint for fine-tuning and LoRA training and an 8-step Turbo checkpoint. Weights are gated on Hugging Face under the Krea 2 Community License; a hosted API also exists."
+  category: open-source-models
+  github: krea-ai/krea-2
+  license: "Apache-2.0 (code); Krea 2 Community License (weights)"
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Frameworks and UIs ----------------
 
 - name: BeatDesign
@@ -691,6 +701,56 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: vLLM-Omni
+  url: https://github.com/vllm-project/vllm-omni
+  docs_url: https://docs.vllm.ai/projects/vllm-omni/en/latest/
+  description: Serving framework from the vLLM project with a diffusion engine and an OpenAI-compatible API server for image, video, and audio generation models.
+  category: frameworks-and-uis
+  github: vllm-project/vllm-omni
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: xDiT
+  url: https://github.com/xdit-project/xDiT
+  docs_url: https://xdit-project.github.io/xDiT/
+  description: Parallel inference engine for Diffusion Transformers that combines sequence, pipeline, and CFG parallelism to run image and video generation across multiple GPUs.
+  category: frameworks-and-uis
+  github: xdit-project/xDiT
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Nunchaku
+  url: https://github.com/nunchux-ai/nunchaku
+  docs_url: https://nunchaku.tech/docs/nunchaku/
+  description: Inference engine for 4-bit SVDQuant diffusion models such as FLUX and Qwen-Image, with ComfyUI and diffusers integration.
+  category: frameworks-and-uis
+  github: nunchux-ai/nunchaku
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: SwarmUI
+  url: https://github.com/mcmonkeyprojects/SwarmUI
+  docs_url: https://github.com/mcmonkeyprojects/SwarmUI/tree/master/docs
+  description: Web UI and API for image generation with a ComfyUI backend, supporting multiple backends and multi-GPU setups.
+  category: frameworks-and-uis
+  github: mcmonkeyprojects/SwarmUI
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: SD.Next
+  url: https://github.com/vladmandic/sdnext
+  docs_url: https://github.com/vladmandic/sdnext/wiki
+  description: Multi-platform web UI and API for diffusion models, built on diffusers.
+  category: frameworks-and-uis
+  github: vladmandic/sdnext
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Image Editing and Enhancement ----------------
 
 - name: ControlNet
@@ -782,6 +842,33 @@
   license: GPL-3.0
   b2_integration: ""
   last_verified: 2026-06-01
+
+- name: FireRed-Image-Edit
+  url: https://github.com/FireRedTeam/FireRed-Image-Edit
+  description: Open-weight instruction-based image editing model focused on identity consistency and multi-element fusion.
+  category: image-editing-and-enhancement
+  github: FireRedTeam/FireRed-Image-Edit
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Step1X-Edit
+  url: https://github.com/stepfun-ai/Step1X-Edit
+  description: StepFun open-weight model for instruction-driven image editing, with inference code and weights.
+  category: image-editing-and-enhancement
+  github: stepfun-ai/Step1X-Edit
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: rembg
+  url: https://github.com/danielgatis/rembg
+  description: Python library, CLI, and HTTP server that removes image backgrounds using U2-Net and other segmentation models.
+  category: image-editing-and-enhancement
+  github: danielgatis/rembg
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- SDKs and Developer Tooling ----------------
 
@@ -886,6 +973,16 @@
   b2_integration: ""
   last_verified: 2026-04-26
 
+- name: Vercel AI SDK
+  url: https://github.com/vercel/ai
+  docs_url: https://ai-sdk.dev
+  description: TypeScript toolkit with a unified generateImage API across providers including OpenAI, fal, and Replicate.
+  category: sdks-and-developer-tooling
+  github: vercel/ai
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- GPU Cloud Providers ----------------
 
 - name: RunPod
@@ -989,6 +1086,25 @@
   b2_integration: https://www.backblaze.com/docs/cloud-storage-s3-compatible-api
   last_verified: 2026-03-01
 
+- name: imgproxy
+  url: https://github.com/imgproxy/imgproxy
+  docs_url: https://docs.imgproxy.net
+  description: Self-hosted server that resizes, converts, and optimizes images on the fly via signed URLs, with S3-compatible storage as a source. Open-source edition; a separate paid Pro edition adds features.
+  category: image-storage-and-delivery
+  github: imgproxy/imgproxy
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: imagor
+  url: https://github.com/cshum/imagor
+  description: libvips-based image processing server and Go library with Thumbor-compatible URLs and S3-compatible loaders.
+  category: image-storage-and-delivery
+  github: cshum/imagor
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Evaluation and Observability ----------------
 
 - name: pytorch-fid
@@ -1044,6 +1160,15 @@
   category: evaluation-and-observability
   b2_integration: ""
   last_verified: 2026-04-21
+
+- name: VQAScore
+  url: https://github.com/linzhiqiu/t2v_metrics
+  description: Library implementing VQAScore and other image-text alignment metrics for scoring text-to-image outputs.
+  category: evaluation-and-observability
+  github: linzhiqiu/t2v_metrics
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Templates and Example Projects ----------------
 
