@@ -174,9 +174,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Backblaze B2](https://www.backblaze.com/cloud-storage)** – S3-compatible object storage at low cost. Free egress via Cloudflare. [Docs](https://www.backblaze.com/docs/cloud-storage-s3-compatible-api) | [B2 integration](https://www.backblaze.com/docs/cloud-storage-s3-compatible-api)
 - **[Cloudflare Images](https://developers.cloudflare.com/images/)** – Image CDN on Cloudflare's global network. Pre-defined variants for transformations.
 - **[Cloudinary](https://cloudinary.com)** – Enterprise image/video CDN with AI-powered transformations. [Docs](https://cloudinary.com/documentation) | SDK: Python, Node, Ruby, PHP, Java, .NET
-- **[imagor](https://github.com/cshum/imagor)** – libvips-based image processing server and Go library with Thumbor-compatible URLs and S3-compatible loaders.
 - **[Imgix](https://imgix.com)** – Real-time image processing CDN. URL-parameter-based transforms. Connects to existing S3/GCS storage. [Docs](https://docs.imgix.com)
-- **[imgproxy](https://github.com/imgproxy/imgproxy)** – Self-hosted server that resizes, converts, and optimizes images on the fly via signed URLs, with S3-compatible storage as a source. Open-source edition; imgproxy Pro is a separate commercial edition. [Docs](https://docs.imgproxy.net)
 
 ## Evaluation and Observability
 
