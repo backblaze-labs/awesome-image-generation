@@ -1151,6 +1151,14 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Pretty Bench Mini 001
+  url: https://prettybench.org/reports
+  docs_url: https://prettybench.org/api/v1/openapi.json
+  description: Text-to-image benchmark that ranks models on blind pairwise preferences for studio portraits from matched prompts, with aggregate Elo scores, win rates, and comparison counts available through a public API.
+  category: evaluation-and-observability
+  b2_integration: ""
+  last_verified: 2026-12-03
+
 # ---------------- Templates and Example Projects ----------------
 
 - name: OpenAI Cookbook (GPT Image)
