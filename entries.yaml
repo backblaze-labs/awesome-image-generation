@@ -920,6 +920,17 @@
   b2_integration: ""
   last_verified: 2026-11-19
 
+- name: GenMagic
+  url: https://genmagic.co
+  docs_url: https://genmagic.co/developers
+  description: OpenAI-compatible REST API and remote MCP server for multi-model image generation and editing across Nano Banana, GPT Image, FLUX, Seedream, Recraft, and Qwen Image.
+  category: text-to-image-apis
+  sdks:
+    - {language: JavaScript, url: https://www.npmjs.com/package/genmagic}
+    - {language: Python, url: https://pypi.org/project/genmagic/}
+  b2_integration: ""
+  last_verified: 2026-12-04
+
 - name: fal.ai SDK
   url: https://github.com/fal-ai/fal-js
   docs_url: https://docs.fal.ai
