@@ -1198,6 +1198,16 @@
   b2_integration: ""
   last_verified: 2026-03-01
 
+- name: Nexior
+  url: https://github.com/AceDataCloud/Nexior
+  docs_url: https://github.com/AceDataCloud/Nexior#-quick-start
+  description: Self-hostable Vue and Capacitor reference workspace for image creation and editing through a developer API.
+  category: templates-and-example-projects
+  github: AceDataCloud/Nexior
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-12-20
+
 - name: CloudGPU
   url: https://cloudgpu.app
   docs_url: https://cloudgpu.app/docs
