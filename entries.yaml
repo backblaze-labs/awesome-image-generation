@@ -51,12 +51,12 @@
 
 - name: MartLLM
   url: https://martllm.com
-  docs_url: https://martllm.com/docs/media
-  description: Prepaid API with OpenAI-style /v1/images/generations and /v1/images/edits endpoints for image models such as Flux, Seedream and Nano Banana, on the same key as its text and video models; each request returns its cost.
+  docs_url: https://martllm.com/docs/mcp
+  description: Prepaid multi-vendor API with OpenAI-style /v1/images/generations and editing endpoints plus a hosted MCP server; studio_import_brand reads a product or store page into structured JSON as generation input.
   category: text-to-image-apis
-  tags: [openai-compatible, image-editing, aggregator]
+  tags: [openai-compatible, image-editing, aggregator, mcp]
   b2_integration: ""
-  last_verified: 2026-11-30
+  last_verified: 2026-12-23
 
 - name: Black Forest Labs (FLUX Pro)
   url: https://bfl.ai
