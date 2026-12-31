@@ -920,6 +920,14 @@
   b2_integration: ""
   last_verified: 2026-11-19
 
+- name: Makernice
+  url: https://makernice.com
+  docs_url: https://makernice.com/docs/
+  description: Unified pay-as-you-go REST API for 6 image models (Seedream 5.5 / 5.0 Pro / 5.0, MiniMax H3 Image, Qwen3 Image / Pro) and 19 video models, with upfront quote-before-run pricing and open JSON rates.
+  category: text-to-image-apis
+  b2_integration: ""
+  last_verified: 2026-12-31
+
 - name: fal.ai SDK
   url: https://github.com/fal-ai/fal-js
   docs_url: https://docs.fal.ai
